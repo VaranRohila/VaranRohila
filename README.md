@@ -24,7 +24,7 @@ I speak consistent `Python`, fluent `Sarcasm`, and broken `C++`.
 ---
 
 ## 🚀 Featured Agentic AI Projects
-Check out my [**Full Portfolio**](https://varanrohila.github.io/) for the complete experience (it has neon lights!).
+Check out my [**Full Portfolio**](https://varanrohila.github.io/](https://varanrohila.github.io/portfolio/) for the complete experience (it has neon lights!).
 
 ### [MediAgent Orchestrator](https://github.com/VaranRohila/mediagent)
 *Autonomous AI Healthcare Triage & Documentation System.*
@@ -41,7 +41,7 @@ Check out my [**Full Portfolio**](https://varanrohila.github.io/) for the comple
 ---
 
 ## 📫 Get In Touch
-- 🌐 **Portfolio**: [varanrohila.github.io](https://varanrohila.github.io/)
+- 🌐 **Portfolio**: [varanrohila.github.io/portfolio/](https://varanrohila.github.io/](https://varanrohila.github.io/portfolio/)
 - 💼 **LinkedIn**: [linkedin.com/in/varan-singh-rohila](https://linkedin.com/in/varan-singh-rohila)
 - 📧 **Email**: [varansinghrohila@gmail.com](mailto:varansinghrohila@gmail.com)
 
